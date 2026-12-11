@@ -1,0 +1,27 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+brew_desk/build/
+brew_desk/dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local app bundles
+*.app/
+swift/*.app/
+swift/Brew Desk.app/
+
+# OS files
+.DS_Store
+
+# Local secrets / logs
+*.log
+.env
+
+# Compiled Swift executable
+swift/BrewDesk/brewdesk
+
+# Local planning ledgers
+.superpowers/
